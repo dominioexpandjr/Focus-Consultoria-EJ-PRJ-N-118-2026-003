@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Eye, EyeOff, LogOut } from 'lucide-react';
 import { supabase } from '../lib/supabase.js';
-import ExpandAzul from './src/assets/expandJRLogoAzul_1.webp';
+import Logo from '../assets/expandJRLogoAzul_1.webp';
 import {
   alterarEmailAdmin,
   alterarSenhaAdmin,
@@ -253,7 +253,7 @@ function Admin() {
     <div className="container admin-page">
       <div className="logo">
         <img
-          src="./src/assets/expandJRLogoAzul_1.webp"
+          src = {Logo}
           alt="Logo azul da ExpandJR"
         />
       </div>
