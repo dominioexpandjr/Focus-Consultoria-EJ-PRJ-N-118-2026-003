@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Eye, EyeOff, LogOut } from 'lucide-react';
 import { supabase } from '../lib/supabase.js';
-
+import ExpandAzul from './src/assets/expandJRLogoAzul_1.webp';
 import {
   alterarEmailAdmin,
   alterarSenhaAdmin,
