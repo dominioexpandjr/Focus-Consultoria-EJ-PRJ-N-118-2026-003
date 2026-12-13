@@ -1,4 +1,4 @@
-import ExpandAzul from '../../../assets/expandJRLogoAzul 1.webp';
+import ExpandAzul from '../../../assets/expandJRLogoAzul_1.webp';
 import './DiferenciaisSection.css';
 
 const TITULO = 'Por que escolher a';
