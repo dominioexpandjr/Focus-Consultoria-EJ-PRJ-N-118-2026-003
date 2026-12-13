@@ -253,7 +253,7 @@ function Admin() {
     <div className="container admin-page">
       <div className="logo">
         <img
-          src="./src/assets/expandJRLogoAzul1.webp"
+          src="./src/assets/expandJRLogoAzul 1.webp"
           alt="Logo azul da ExpandJR"
         />
       </div>
